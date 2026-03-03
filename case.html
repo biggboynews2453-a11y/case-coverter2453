@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Text Case Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>⚡ Smart Case Converter</h1>
+    <p>Convert your text instantly into different cases.</p>
+
+    <textarea id="textInput" placeholder="Type or paste your text here..."></textarea>
+
+    <div class="buttons">
+        <button onclick="convertCase('sentence')">Sentence case</button>
+        <button onclick="convertCase('lower')">lower case</button>
+        <button onclick="convertCase('upper')">UPPER CASE</button>
+        <button onclick="convertCase('capitalized')">Capitalized Case</button>
+        <button onclick="convertCase('alternating')">aLtErNaTiNg cAsE</button>
+        <button onclick="convertCase('title')">Title Case</button>
+        <button onclick="convertCase('inverse')">InVeRsE cAsE</button>
+        <button onclick="clearText()">Clear</button>
+    </div>
+
+    <div class="stats">
+        <span id="charCount">Characters: 0</span>
+        <span id="wordCount">Words: 0</span>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
